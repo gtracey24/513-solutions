@@ -70,7 +70,7 @@
     },
     {
       "label": "Property Management",
-      "url": "property-management"
+      "url": "/property-management"
     }
   ],
   "services": [
@@ -159,15 +159,19 @@
   "gallery": [
     {
       "image": "assets/images/gallery-1.webp",
-      "caption": "Collaborating wisdf clients to build effective solutions."
+      "caption": "Interior of a large room with modern design and natural light."
     },
     {
       "image": "assets/images/gallery-2.webp",
-      "caption": "Designing modern, user‑focused digital experiences."
+      "caption": "Employee working on flooring project."
     },
     {
       "image": "assets/images/gallery-3.webp",
-      "caption": "Celebrating successful launches and project milestones."
+      "caption": "Employee working on a shower project."
+    },
+    {
+      "image": "assets/images/gallery-5.webp",
+      "caption": "Drone image of a residental deck project."
     }
   ],
   "about": {
